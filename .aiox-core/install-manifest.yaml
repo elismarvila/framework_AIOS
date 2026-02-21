@@ -8,9 +8,9 @@
 # - File types for categorization
 #
 version: 5.0.3
-generated_at: "2026-03-09T22:34:04.978Z"
+generated_at: "2026-03-09T22:34:40.924Z"
 generator: scripts/generate-install-manifest.js
-file_count: 1089
+file_count: 1091
 files:
   - path: cli/commands/config/index.js
     hash: sha256:25c4b9bf4e0241abf7754b55153f49f1a214f1fb5fe904a576675634cb7b3da9
@@ -2805,9 +2805,9 @@ files:
     type: code
     size: 745
   - path: infrastructure/contracts/compatibility/aiox-4.0.4.yaml
-    hash: sha256:368f109de5120d4c18c778fb5c631a597c9d0024a86882440d87e335b384acfc
+    hash: sha256:1837b220abed8259d8a08c58e85018f0a4039c1b96bdeed0711063a67e4a960c
     type: infrastructure
-    size: 1072
+    size: 1104
   - path: infrastructure/index.js
     hash: sha256:b7b640ef27e47539a56be2508551801a08b743c595ba60067c3013217fa1b756
     type: infrastructure
@@ -3081,9 +3081,9 @@ files:
     type: script
     size: 5534
   - path: infrastructure/scripts/ide-sync/index.js
-    hash: sha256:18577efb2bc90a58102173bec42cadab02a85c479a62f2e6f9e4b5a40064ddae
+    hash: sha256:ef599780c98f4cfc5e4144d23a991699455b6e205549ba2b516f5c4f86a108af
     type: script
-    size: 16058
+    size: 15368
   - path: infrastructure/scripts/ide-sync/README.md
     hash: sha256:c18c2563b2ca64580a4814edd3c20a79c96f33fa8b953ee02206ef0faad53d35
     type: script
@@ -3108,6 +3108,10 @@ files:
     hash: sha256:6d365be4a55e2f5ced316a0efbfa50fb925562f3e145d47a86c57a2c685343ac
     type: script
     size: 5693
+  - path: infrastructure/scripts/ide-sync/utils/antigravity-workflows.js
+    hash: sha256:6ee20f1b83c1d8aa498878bb294a5331e6ec1165b2f2f503844d3f64475cb094
+    type: script
+    size: 1751
   - path: infrastructure/scripts/ide-sync/validator.js
     hash: sha256:356c78125db7f88d14f4e521808e96593d729291c3d7a1c36cb02f78b4aef8fc
     type: script
@@ -3324,6 +3328,10 @@ files:
     hash: sha256:5f5f89a1fcf02ba340772ed30ade56fc346114d7a4d43e6d69af40858c64b180
     type: script
     size: 14900
+  - path: infrastructure/scripts/validate-antigravity-integration.js
+    hash: sha256:1a1550a8d20375dae75876eb584b60dbf0bb9ec3b89fbeb96ae0a42cd242ed17
+    type: script
+    size: 2641
   - path: infrastructure/scripts/validate-claude-integration.js
     hash: sha256:3b4e996c2597966fad966d1b2beaecdbda003f6529c41687dfe419d62a319ec6
     type: script
@@ -3341,9 +3349,9 @@ files:
     type: script
     size: 6692
   - path: infrastructure/scripts/validate-parity.js
-    hash: sha256:7f651b869bd501e97d6dccb51dab434818492bc5b02f5eaea00db808cd17cd4c
+    hash: sha256:24380603c2079113b79593be3287e7aade59722f91ac0489225818b9fab563c5
     type: script
-    size: 12683
+    size: 12963
   - path: infrastructure/scripts/validate-paths.js
     hash: sha256:17d453afbfb15bb85ffce096e0ae95a69838b10b3d7a9538ea35664ce851159a
     type: script
