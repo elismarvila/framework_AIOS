@@ -8,7 +8,7 @@
 # - File types for categorization
 #
 version: 5.0.3
-generated_at: "2026-03-09T22:34:40.924Z"
+generated_at: "2026-03-09T22:34:53.183Z"
 generator: scripts/generate-install-manifest.js
 file_count: 1091
 files:
@@ -3109,9 +3109,9 @@ files:
     type: script
     size: 5693
   - path: infrastructure/scripts/ide-sync/utils/antigravity-workflows.js
-    hash: sha256:6ee20f1b83c1d8aa498878bb294a5331e6ec1165b2f2f503844d3f64475cb094
+    hash: sha256:f7420ae3b39e6b2741d10f8f59e58e94a2b9b237ab5db516e4ed11d33849aa3c
     type: script
-    size: 1751
+    size: 1939
   - path: infrastructure/scripts/ide-sync/validator.js
     hash: sha256:356c78125db7f88d14f4e521808e96593d729291c3d7a1c36cb02f78b4aef8fc
     type: script
@@ -3329,9 +3329,9 @@ files:
     type: script
     size: 14900
   - path: infrastructure/scripts/validate-antigravity-integration.js
-    hash: sha256:1a1550a8d20375dae75876eb584b60dbf0bb9ec3b89fbeb96ae0a42cd242ed17
+    hash: sha256:5f717462d1ec8fb513261658d1f36c8d7b12c8393b0b4f42847578b0c81ebff8
     type: script
-    size: 2641
+    size: 2804
   - path: infrastructure/scripts/validate-claude-integration.js
     hash: sha256:3b4e996c2597966fad966d1b2beaecdbda003f6529c41687dfe419d62a319ec6
     type: script
