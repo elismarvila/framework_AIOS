@@ -8,9 +8,9 @@
 # - File types for categorization
 #
 version: 5.0.3
-generated_at: "2026-03-08T05:16:46.992Z"
+generated_at: "2026-03-08T05:47:31.559Z"
 generator: scripts/generate-install-manifest.js
-file_count: 1091
+file_count: 1092
 files:
   - path: cli/commands/config/index.js
     hash: sha256:25c4b9bf4e0241abf7754b55153f49f1a214f1fb5fe904a576675634cb7b3da9
@@ -437,9 +437,9 @@ files:
     type: core
     size: 25738
   - path: core/execution/time-travel.js
-    hash: sha256:535683b7d272798246e526bde570535fa20a694fcf38fc4e5caa6039e3c36bfc
+    hash: sha256:eb133cf60cb26c7771c07bfbc4809872d688f94abdbee995e14a7d4efc379da0
     type: core
-    size: 19783
+    size: 21615
   - path: core/execution/wave-executor.js
     hash: sha256:4e2324edb37ae0729062b5ac029f2891e050e7efd3a48d0f4a1dc4f227a6716b
     type: core
@@ -796,10 +796,6 @@ files:
     hash: sha256:0063eff42caf0dda759c0390ac323e7b102f5507f27b8beb7b0acc2fbec407c4
     type: core
     size: 33058
-  - path: core/memory/strategy-optimizer.js
-    hash: sha256:8416e01920ed7f3d6f6ca7f20d7c1db1becc4b0f00ab28d51f1d18ddfe59329d
-    type: core
-    size: 14887
   - path: core/migration/migration-config.yaml
     hash: sha256:c251213b99ce86c9b15311d51a0b464b7fc25179455c4c6c107cae76cf49d1ab
     type: core
@@ -836,6 +832,10 @@ files:
     hash: sha256:cedd09f6938b3e1e0e19c06f4763de00281ddb31529d16ab9e4f74d194a3bd3b
     type: core
     size: 19293
+  - path: core/orchestration/cognitive-load-balancer.js
+    hash: sha256:30ca230b9998a4d855bdb7095d6b51cdfb1797c94073500a7d867bf7c73586dd
+    type: core
+    size: 35104
   - path: core/orchestration/condition-evaluator.js
     hash: sha256:8bf565cf56194340ff4e1d642647150775277bce649411d0338faa2c96106745
     type: core
@@ -940,6 +940,10 @@ files:
     hash: sha256:92e9d5bea78c3db4940c39f79e537821b36451cd524d69e6b738272aa63c08b6
     type: core
     size: 12849
+  - path: core/orchestration/swarm-intelligence.js
+    hash: sha256:b9c0e2050639c3dbf9cf404e781799dd02fbb8d8157fd60a91ba47f17112bf53
+    type: core
+    size: 34678
   - path: core/orchestration/task-complexity-classifier.js
     hash: sha256:33b3b7c349352d607c156e0018c508f0869a1c7d233d107bed194a51bc608c93
     type: core
