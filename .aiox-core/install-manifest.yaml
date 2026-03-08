@@ -8,7 +8,7 @@
 # - File types for categorization
 #
 version: 5.0.3
-generated_at: "2026-03-08T05:58:23.635Z"
+generated_at: "2026-03-08T06:20:29.531Z"
 generator: scripts/generate-install-manifest.js
 file_count: 1091
 files:
@@ -1229,7 +1229,7 @@ files:
     type: data
     size: 9575
   - path: data/entity-registry.yaml
-    hash: sha256:53f03343b9ddc212d2203ee4ceaa044911fd4d6ccb21ab1dd5baf43535bb448f
+    hash: sha256:eceaba9d1de06b854c8dd7b0229c3b2b99c6dac0938d9c841a042e45e214b2f2
     type: data
     size: 522285
   - path: data/learned-patterns.yaml
