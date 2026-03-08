@@ -828,10 +828,6 @@ files:
     hash: sha256:cedd09f6938b3e1e0e19c06f4763de00281ddb31529d16ab9e4f74d194a3bd3b
     type: core
     size: 19293
-  - path: core/orchestration/cognitive-load-balancer.js
-    hash: sha256:b3c3c865f2751cb3b39807c782cad21268900c558b7c9dc8a3607108699ff2bc
-    type: core
-    size: 35031
   - path: core/orchestration/condition-evaluator.js
     hash: sha256:8bf565cf56194340ff4e1d642647150775277bce649411d0338faa2c96106745
     type: core
